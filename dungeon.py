@@ -4,8 +4,8 @@ from openai import OpenAI
 # Initialize OpenAI client (You may want to securely manage your key in production)
 client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
 
-st.set_page_config(page_title="Sarcastic Dungeon Adventure", page_icon=":crystal_ball:")
-st.title("🧙 Sarcastic Dungeon Master Adventure")
+st.set_page_config(page_title="Dungeon Adventure", page_icon=":crystal_ball:")
+st.title("🧙 Dungeon Master Adventure")
 st.write("Survive the dungeon, if you can. Or don't. The world's not waiting for *you*.")
 
 # Initialize game state
